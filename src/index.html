@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>磁場可視化シミュレーション</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="toolbar">
+            <button id="addMagnet" class="tool-btn" title="磁石を追加">
+                <span class="icon">🧲</span>
+                <span class="label">追加</span>
+            </button>
+            <button id="deleteMagnet" class="tool-btn" title="磁石を削除">
+                <span class="icon">🗑️</span>
+                <span class="label">削除</span>
+            </button>
+            <div class="separator"></div>
+            <button id="toggleFieldLines" class="tool-btn active" title="磁力線表示">
+                <span class="icon">〰️</span>
+                <span class="label">磁力線</span>
+            </button>
+            <button id="toggleColorMap" class="tool-btn" title="磁束密度">
+                <span class="icon">🌈</span>
+                <span class="label">密度</span>
+            </button>
+            <button id="toggleParticles" class="tool-btn" title="鉄粉">
+                <span class="icon">✨</span>
+                <span class="label">鉄粉</span>
+            </button>
+            <div class="separator"></div>
+            <button id="resetView" class="tool-btn" title="リセット">
+                <span class="icon">↺</span>
+                <span class="label">リセット</span>
+            </button>
+        </header>
+
+        <main class="canvas-container">
+            <canvas id="magneticField"></canvas>
+        </main>
+
+        <footer class="info-bar">
+            <span id="instructions">ドラッグで移動 | ダブルクリックで回転 | 右クリックで削除</span>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
